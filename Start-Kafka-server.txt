@@ -1,0 +1,16 @@
+1. Start Zookeeper:
+
+Open a Command Prompt and navigate to your Kafka installation directory (e.g., cd C:\kafka).
+Execute the following command to start Zookeeper, which Kafka relies on for metadata management:
+Code
+
+        .\bin\windows\zookeeper-server-start.bat .\config\zookeeper.properties
+This will start Zookeeper using the default configuration file.
+
+
+2. Start Kafka Server:
+Open a new Command Prompt window and navigate to your Kafka installation directory.
+Execute the following command to start the Kafka broker:
+Code
+
+        .\bin\windows\kafka-server-start.bat .\config\server.properties
